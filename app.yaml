@@ -1,0 +1,23 @@
+command:
+  - "python"
+  - "-m"
+  - "uvicorn"
+  - "app:app"
+  - "--host"
+  - "0.0.0.0"
+  - "--port"
+  - "8000"
+env:
+  - name: GENIE_SPACE_ID
+    valueFrom: genie-space
+resources:
+  - name: genie-space
+    description: "Genie Space"
+    genie_space:
+      id: 01f0da3317ad1949b84f16a427c6fd39
+      permission: CAN_RUN
+  - name: sql-warehouse
+    description: "SQL Warehouse"
+    sql_warehouse:
+      id: 457093508c7ea70a
+      permission: CAN_USE
