@@ -73,7 +73,7 @@ Follow these steps to get the app running in your Databricks workspace.
 3. Click the **⋮** menu → **Create** → **Git folder**.
 4. Paste the repo URL:
    ```
-   https://github.com/jay-mehta-data/genie-app.git
+   https://github.com/jaymehtadadb/genie-app.git
    ```
 5. Click **Create Git folder**. The repo will be cloned into your workspace.
 
